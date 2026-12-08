@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "de6e468ac5e8ed6c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/crpsprt1/.gemini/antigravity/brain/7537ea1c-29d4-400d-948c-effe39d217b7/dallas_lock_80_guide.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "dallas_lock_80_guide"
-            }
-          },
-          {
             "id": "952e8f39ad695188",
             "type": "leaf",
             "state": {
@@ -35,8 +21,7 @@
               "title": "dallas_lock_80_guide"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -206,10 +191,11 @@
   },
   "active": "952e8f39ad695188",
   "lastOpenFiles": [
+    "maintenance_guide.md",
+    "file:C:/Users/crpsprt1/.gemini/antigravity/brain/7537ea1c-29d4-400d-948c-effe39d217b7/dallas_lock_80_guide.md",
     "raw_reviews_filtration.md",
     "file:C:/Users/crpsprt1/Downloads/mercedes_benz_reliability_report.md",
     "plans.md",
-    "maintenance_guide.md",
     "Текстовый документ.txt",
     "system_architecture_guide.md",
     "Добро пожаловать.md",
