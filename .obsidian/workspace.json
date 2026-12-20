@@ -8,34 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "952e8f39ad695188",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/crpsprt1/.gemini/antigravity/brain/6f4e9908-6b31-4a19-b1ec-a8ea45136ae4/kes_lab_guide.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "kes_lab_guide"
-            }
-          },
-          {
-            "id": "bc47c9db1e270459",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/crpsprt1/Desktop/якименко ПАСЗИ/кес/kes_lab_guide.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "kes_lab_guide"
-            }
-          },
-          {
             "id": "b6306325c572adc9",
             "type": "leaf",
             "state": {
@@ -49,8 +21,7 @@
               "title": "kes_lab_guide"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
